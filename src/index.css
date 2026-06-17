@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/*@apply para poder reutilizar esas utilidades dentro de un archivo CSS.*/
+body {
+    @apply bg-gray-50;
+}
